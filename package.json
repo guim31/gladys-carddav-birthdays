@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@gladysassistant/integration-sdk": "^0.16.1",
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
